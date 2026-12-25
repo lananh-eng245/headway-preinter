@@ -81,7 +81,7 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600;min-height:44px;disp
 .uhero .hart svg{min-height:0}
 @media(min-width:900px){.items:not(.order){grid-template-columns:1fr 1fr;column-gap:44px;align-items:start}}
 @media(max-width:620px){.tabs a{flex-direction:column;gap:0;font-size:15px;line-height:1.2;white-space:nowrap;padding:5px 0}.tabs img{display:none}.tabs small{font-size:12.5px}}
-@media(max-width:520px){.steps a{font-size:14px}.player{flex-wrap:wrap}.pinfo{grid-template-columns:minmax(0,1fr) auto}.brand{font-size:19px}.top .btn{padding:6px 14px}.pinfo small{white-space:nowrap}}
+@media(max-width:520px){.steps a{font-size:14px}.player{flex-wrap:wrap}.pinfo{grid-template-columns:minmax(0,1fr)}.pinfo b{overflow-wrap:anywhere}.brand{font-size:19px}.top .btn{padding:6px 14px}.pinfo small{white-space:nowrap}}
 
 /* Book activities in order, then the extra practice */
 .step,.extra{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}.step+.step{border-top:2px dashed #1f2f5522;padding-top:26px}
